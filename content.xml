@@ -1,0 +1,1519 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260506175051TGJRLU</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260506175051BXK72P</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Pensar con criterio en la era digital: ciencia, filosofía, opinión y verdad</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Filosofía 1.º Bachillerato</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Carmen Castán Baena</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto para Filosofía de 1.º de Bachillerato sobre formas de conocimiento, pensamiento crítico, desinformación y ciudadanía digital</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778082293625</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>2719d26a-31c1-4249-b5d5-e39e2bcb8b73</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>2719d26a-31c1-4249-b5d5-e39e2bcb8b73</odePageId>
+      <odeBlockId>block-1778077622748-oh31ajfc8</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>2719d26a-31c1-4249-b5d5-e39e2bcb8b73</odePageId>
+          <odeBlockId>block-1778077622748-oh31ajfc8</odeBlockId>
+          <odeIdeviceId>idevice-1778077622746-0mslzbz02</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Bienvenidos a este proyecto de Filosofía para 1.º de Bachillerato.</p>
+<p>A lo largo de varias sesiones aprenderás a distinguir entre ciencia, filosofía, religión, opinión y desinformación. Además, trabajarás con recursos digitales, analizarás información con criterio y elaborarás un producto final propio en el que sintetizarás lo aprendido de forma clara y visual.<br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778077622746-0mslzbz02","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Bienvenidos a este proyecto de Filosofía para 1.º de Bachillerato.</p>\n<p>A lo largo de varias sesiones aprenderás a distinguir entre ciencia, filosofía, religión, opinión y desinformación. Además, trabajarás con recursos digitales, analizarás información con criterio y elaborarás un producto final propio en el que sintetizarás lo aprendido de forma clara y visual.<br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778077809791-bfm9boykb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778077809791-bfm9boykb</odePageId>
+      <odeBlockId>block-1778077838638-8bozdi5sh</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778077809791-bfm9boykb</odePageId>
+          <odeBlockId>block-1778077838638-8bozdi5sh</odeBlockId>
+          <odeIdeviceId>idevice-1778077838637-wi62pfqpb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto se centra en la diferencia entre ciencia, filosofía, religión, opinión y desinformación, y en la necesidad de que el alumnado aprenda a analizar con criterio la información que recibe, especialmente en entornos digitales.</p>
+<p>Nivel al que va dirigido: 1.º de Bachillerato</p>
+<p>Temporalización aproximada: 8 sesiones.</p>
+<p>Materia a la que está dirigida: Filosofía</p>
+<p>Idioma: Castellano</p>
+<p>Con este proyecto se pretende que el alumnado aprenda a distinguir distintas formas de conocimiento y a reflexionar sobre las diferencias entre ciencia, filosofía, religión, opinión y desinformación. La intención no es solo que conozca definiciones, sino que sea capaz de analizar informaciones, comparar enfoques, justificar ideas y elaborar respuestas propias con sentido crítico. Además, el proyecto incorpora el uso de herramientas digitales de forma guiada para que el alumnado pueda consultar materiales, seleccionar información relevante, organizar ideas y elaborar un producto final.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778077838637-wi62pfqpb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto se centra en la diferencia entre ciencia, filosofía, religión, opinión y desinformación, y en la necesidad de que el alumnado aprenda a analizar con criterio la información que recibe, especialmente en entornos digitales.</p>\n<p>Nivel al que va dirigido: 1.º de Bachillerato</p>\n<p>Temporalización aproximada: 8 sesiones.</p>\n<p>Materia a la que está dirigida: Filosofía</p>\n<p>Idioma: Castellano</p>\n<p>Con este proyecto se pretende que el alumnado aprenda a distinguir distintas formas de conocimiento y a reflexionar sobre las diferencias entre ciencia, filosofía, religión, opinión y desinformación. La intención no es solo que conozca definiciones, sino que sea capaz de analizar informaciones, comparar enfoques, justificar ideas y elaborar respuestas propias con sentido crítico. Además, el proyecto incorpora el uso de herramientas digitales de forma guiada para que el alumnado pueda consultar materiales, seleccionar información relevante, organizar ideas y elaborar un producto final.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778077909646-6k4255f6p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Qué vas a aprender</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Qué vas a aprender</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778077909646-6k4255f6p</odePageId>
+      <odeBlockId>block-1778077912678-nrvwtquo5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778077909646-6k4255f6p</odePageId>
+          <odeBlockId>block-1778077912678-nrvwtquo5</odeBlockId>
+          <odeIdeviceId>idevice-1778077912677-jk938l1jv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proyecto aprenderás a:</p>
+<ul>
+<li>distinguir entre ciencia, filosofía, religión, opinión y desinformación</li>
+<li>analizar mensajes e informaciones con mayor sentido crítico</li>
+<li>detectar falacias, sesgos y afirmaciones poco fiables</li>
+<li>buscar y seleccionar información de forma segura y responsable</li>
+<li>trabajar en grupo y participar en debates filosóficos</li>
+<li>usar herramientas digitales con criterio</li>
+<li>elaborar una infografía final en Canva</li>
+<li>reflexionar sobre privacidad, identidad digital y derechos digitales</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778077912677-jk938l1jv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proyecto aprenderás a:</p>\n<ul>\n<li>distinguir entre ciencia, filosofía, religión, opinión y desinformación</li>\n<li>analizar mensajes e informaciones con mayor sentido crítico</li>\n<li>detectar falacias, sesgos y afirmaciones poco fiables</li>\n<li>buscar y seleccionar información de forma segura y responsable</li>\n<li>trabajar en grupo y participar en debates filosóficos</li>\n<li>usar herramientas digitales con criterio</li>\n<li>elaborar una infografía final en Canva</li>\n<li>reflexionar sobre privacidad, identidad digital y derechos digitales</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778077988308-ebvff2a0i</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778077988308-ebvff2a0i</odePageId>
+      <odeBlockId>block-1778077990491-y3671r0ha</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778077988308-ebvff2a0i</odePageId>
+          <odeBlockId>block-1778077990491-y3671r0ha</odeBlockId>
+          <odeIdeviceId>idevice-1778077990490-vd9rv320z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El producto final del proyecto será una infografía o breve presentación elaborada en Canva, realizada en pequeño grupo.</p>
+<p>En ella deberéis incluir:</p>
+<ul>
+<li>las diferencias entre ciencia, filosofía, religión, opinión y desinformación</li>
+<li>ejemplos actuales relacionados con cada una de ellas</li>
+<li>una breve reflexión sobre el uso responsable de la información digital</li>
+<li>y algunas recomendaciones sobre privacidad o identidad digital</li>
+</ul>
+<p>Además, cada grupo realizará una exposición oral breve para presentar su trabajo al resto de la clase y explicar cómo ha organizado la información.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778077990490-vd9rv320z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El producto final del proyecto será una infografía o breve presentación elaborada en Canva, realizada en pequeño grupo.</p>\n<p>En ella deberéis incluir:</p>\n<ul>\n<li>las diferencias entre ciencia, filosofía, religión, opinión y desinformación</li>\n<li>ejemplos actuales relacionados con cada una de ellas</li>\n<li>una breve reflexión sobre el uso responsable de la información digital</li>\n<li>y algunas recomendaciones sobre privacidad o identidad digital</li>\n</ul>\n<p>Además, cada grupo realizará una exposición oral breve para presentar su trabajo al resto de la clase y explicar cómo ha organizado la información.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078082873-0vx55ytbs</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y derechos digitales</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y derechos digitales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078082873-0vx55ytbs</odePageId>
+      <odeBlockId>block-1778078085318-0tea2sies</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078082873-0vx55ytbs</odePageId>
+          <odeBlockId>block-1778078085318-0tea2sies</odeBlockId>
+          <odeIdeviceId>idevice-1778078085316-02anfsxuz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Antes de comenzar el proyecto, es importante recordar algunas normas básicas sobre protección de datos personales, privacidad e identidad digital. Utilizar herramientas digitales también implica hacerlo de forma segura, crítica y respetuosa con los derechos propios y ajenos.</p>
+<p>En la siguiente infografía encontrarás recomendaciones básicas para trabajar y comunicarte en entornos digitales con seguridad y responsabilidad.</p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;"><img src="{{context_path}}/content/resources/PRotege tus datos y tu identidad diguital.png" title="Infografía protección de datos " width="1536" height="1086" alt="" /></span></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078085316-02anfsxuz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Antes de comenzar el proyecto, es importante recordar algunas normas básicas sobre protección de datos personales, privacidad e identidad digital. Utilizar herramientas digitales también implica hacerlo de forma segura, crítica y respetuosa con los derechos propios y ajenos.</p>\n<p>En la siguiente infografía encontrarás recomendaciones básicas para trabajar y comunicarte en entornos digitales con seguridad y responsabilidad.</p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\"><img src=\"{{context_path}}/content/resources/PRotege tus datos y tu identidad diguital.png\" title=\"Infografía protección de datos \" width=\"1536\" height=\"1086\" alt=\"\" /></span></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078240411-d54fneddc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para el alumnado</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para el alumnado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078240411-d54fneddc</odePageId>
+      <odeBlockId>block-1778078251239-15g5ym8wv</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078240411-d54fneddc</odePageId>
+          <odeBlockId>block-1778078251239-15g5ym8wv</odeBlockId>
+          <odeIdeviceId>idevice-1778078251234-cge9qoohc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este espacio encontrarás los recursos que necesitarás para realizar el proyecto: materiales de contenido filosófico, tutoriales, vídeos, orientaciones para buscar información fiable y recomendaciones sobre privacidad e identidad digital.</p>
+<p>Consulta estos materiales antes y durante las distintas tareas del proyecto:</p>
+<ul style="list-style-type: square;">
+<li><a href="https://padlet.com/carmcastb8/recursos-para-el-proyecto-pensar-con-criterio-en-la-era-digi-vha01k580x6nh1pp">https://padlet.com/carmcastb8/recursos-para-el-proyecto-pensar-con-criterio-en-la-era-digi-vha01k580x6nh1pp</a></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078251234-cge9qoohc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este espacio encontrarás los recursos que necesitarás para realizar el proyecto: materiales de contenido filosófico, tutoriales, vídeos, orientaciones para buscar información fiable y recomendaciones sobre privacidad e identidad digital.</p>\n<p>Consulta estos materiales antes y durante las distintas tareas del proyecto:</p>\n<ul style=\"list-style-type: square;\">\n<li><a href=\"https://padlet.com/carmcastb8/recursos-para-el-proyecto-pensar-con-criterio-en-la-era-digi-vha01k580x6nh1pp\">https://padlet.com/carmcastb8/recursos-para-el-proyecto-pensar-con-criterio-en-la-era-digi-vha01k580x6nh1pp</a></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078301578-25cryj4ks</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades del proyecto</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078301578-25cryj4ks</odePageId>
+      <odeBlockId>block-1778078315401-hac33fuc3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078301578-25cryj4ks</odePageId>
+          <odeBlockId>block-1778078315401-hac33fuc3</odeBlockId>
+          <odeIdeviceId>idevice-1778078315399-z80r16n2n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación se presenta la secuencia de actividades del proyecto. Cada sesión incluye la tarea principal, la forma de trabajo, el espacio y las herramientas que utilizaremos.</p>
+<p> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078315399-z80r16n2n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación se presenta la secuencia de actividades del proyecto. Cada sesión incluye la tarea principal, la forma de trabajo, el espacio y las herramientas que utilizaremos.</p>\n<p> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078351109-3lhud8p01</odePageId>
+  <odeParentPageId>page-1778078301578-25cryj4ks</odeParentPageId>
+  <pageName>Sesión 1</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 1</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078351109-3lhud8p01</odePageId>
+      <odeBlockId>block-1778078361458-5pmaokgxi</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078351109-3lhud8p01</odePageId>
+          <odeBlockId>block-1778078361458-5pmaokgxi</odeBlockId>
+          <odeIdeviceId>idevice-1778078361456-wafd4chcj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tarea: Activación de ideas previas y clasificación inicial de mensajes.<br />Qué haremos: Analizaremos titulares, mensajes breves y ejemplos de información para distinguir si pertenecen al ámbito de la ciencia, la filosofía, la religión, la opinión o la desinformación.<br />Agrupamiento: Pequeño grupo y puesta en común en gran grupo.<br />Espacio: Aula ordinaria.<br />Herramientas: Padlet, proyector.<br />Resultado: Primeras hipótesis y clasificación inicial.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078361456-wafd4chcj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tarea: Activación de ideas previas y clasificación inicial de mensajes.<br />Qué haremos: Analizaremos titulares, mensajes breves y ejemplos de información para distinguir si pertenecen al ámbito de la ciencia, la filosofía, la religión, la opinión o la desinformación.<br />Agrupamiento: Pequeño grupo y puesta en común en gran grupo.<br />Espacio: Aula ordinaria.<br />Herramientas: Padlet, proyector.<br />Resultado: Primeras hipótesis y clasificación inicial.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078381268-mkozt3ea0</odePageId>
+  <odeParentPageId>page-1778078301578-25cryj4ks</odeParentPageId>
+  <pageName>Sesión 2</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 2</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078381268-mkozt3ea0</odePageId>
+      <odeBlockId>block-1778078390753-476ynf65s</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078381268-mkozt3ea0</odePageId>
+          <odeBlockId>block-1778078390753-476ynf65s</odeBlockId>
+          <odeIdeviceId>idevice-1778078390750-0t5e1xuyl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tarea: Búsqueda guiada de información fiable.<br />Qué haremos: Consultaremos los recursos seleccionados por la profesora y realizaremos una búsqueda pautada para reunir información fiable sobre ciencia, filosofía, religión y opinión.<br />Agrupamiento: Pequeño grupo.<br />Espacio: Aula ordinaria con portátiles o aula TIC.<br />Herramientas: Padlet, Moodle Centros, navegador.<br />Resultado: Selección inicial de fuentes y recogida de información útil.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078390750-0t5e1xuyl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tarea: Búsqueda guiada de información fiable.<br />Qué haremos: Consultaremos los recursos seleccionados por la profesora y realizaremos una búsqueda pautada para reunir información fiable sobre ciencia, filosofía, religión y opinión.<br />Agrupamiento: Pequeño grupo.<br />Espacio: Aula ordinaria con portátiles o aula TIC.<br />Herramientas: Padlet, Moodle Centros, navegador.<br />Resultado: Selección inicial de fuentes y recogida de información útil.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078404103-1hxhu58ko</odePageId>
+  <odeParentPageId>page-1778078301578-25cryj4ks</odeParentPageId>
+  <pageName>Sesión 3</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 3</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078404103-1hxhu58ko</odePageId>
+      <odeBlockId>block-1778078412089-pbf1fwl50</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078404103-1hxhu58ko</odePageId>
+          <odeBlockId>block-1778078412089-pbf1fwl50</odeBlockId>
+          <odeIdeviceId>idevice-1778078412085-7p1ymv0jw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tarea: Comparación de formas de conocimiento.<br />Qué haremos: Elaboraremos una tabla o esquema comparativo entre ciencia, filosofía, religión y opinión, diferenciando objeto, método, finalidad y tipo de verdad.<br />Agrupamiento: Pequeño grupo.<br />Espacio: Aula ordinaria.<br />Herramientas: Canva o plantilla digital.<br />Resultado: Tabla comparativa de las distintas formas de conocimiento.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078412085-7p1ymv0jw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tarea: Comparación de formas de conocimiento.<br />Qué haremos: Elaboraremos una tabla o esquema comparativo entre ciencia, filosofía, religión y opinión, diferenciando objeto, método, finalidad y tipo de verdad.<br />Agrupamiento: Pequeño grupo.<br />Espacio: Aula ordinaria.<br />Herramientas: Canva o plantilla digital.<br />Resultado: Tabla comparativa de las distintas formas de conocimiento.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078432932-ll1cgcpgg</odePageId>
+  <odeParentPageId>page-1778078301578-25cryj4ks</odeParentPageId>
+  <pageName>Sesión 4</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 4</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078432932-ll1cgcpgg</odePageId>
+      <odeBlockId>block-1778078434857-bgq9xy1ap</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078432932-ll1cgcpgg</odePageId>
+          <odeBlockId>block-1778078434857-bgq9xy1ap</odeBlockId>
+          <odeIdeviceId>idevice-1778078434856-hij7ctlan</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tarea: Detección de falacias, sesgos y desinformación.<br />Qué haremos: Analizaremos ejemplos de mensajes digitales para identificar falacias, sesgos y afirmaciones pseudocientíficas.<br />Agrupamiento: Parejas o pequeño grupo.<br />Espacio: Aula ordinaria.<br />Herramientas: Padlet, materiales seleccionados, proyector.<br />Resultado: Análisis comentado de varios ejemplos problemáticos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078434856-hij7ctlan","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tarea: Detección de falacias, sesgos y desinformación.<br />Qué haremos: Analizaremos ejemplos de mensajes digitales para identificar falacias, sesgos y afirmaciones pseudocientíficas.<br />Agrupamiento: Parejas o pequeño grupo.<br />Espacio: Aula ordinaria.<br />Herramientas: Padlet, materiales seleccionados, proyector.<br />Resultado: Análisis comentado de varios ejemplos problemáticos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078448171-z0m8xaa1k</odePageId>
+  <odeParentPageId>page-1778078301578-25cryj4ks</odeParentPageId>
+  <pageName>Sesión 5</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 5</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078448171-z0m8xaa1k</odePageId>
+      <odeBlockId>block-1778078456567-6atfv39wd</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078448171-z0m8xaa1k</odePageId>
+          <odeBlockId>block-1778078456567-6atfv39wd</odeBlockId>
+          <odeIdeviceId>idevice-1778078456566-96bvt7jzh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tarea: Debate filosófico guiado.<br />Qué haremos: Participaremos en un debate sobre preguntas como “¿Todo lo que circula por internet puede considerarse conocimiento?”.<br />Agrupamiento: Gran grupo.<br />Espacio: Aula ordinaria.<br />Herramientas: Guion de debate, pizarra o panel de ideas.<br />Resultado: Intervenciones argumentadas y contraste de ideas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078456566-96bvt7jzh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tarea: Debate filosófico guiado.<br />Qué haremos: Participaremos en un debate sobre preguntas como “¿Todo lo que circula por internet puede considerarse conocimiento?”.<br />Agrupamiento: Gran grupo.<br />Espacio: Aula ordinaria.<br />Herramientas: Guion de debate, pizarra o panel de ideas.<br />Resultado: Intervenciones argumentadas y contraste de ideas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078478330-33bosxmzg</odePageId>
+  <odeParentPageId>page-1778078301578-25cryj4ks</odeParentPageId>
+  <pageName>Sesión 6</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 6</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078478330-33bosxmzg</odePageId>
+      <odeBlockId>block-1778078486081-zqu9de6hv</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078478330-33bosxmzg</odePageId>
+          <odeBlockId>block-1778078486081-zqu9de6hv</odeBlockId>
+          <odeIdeviceId>idevice-1778078486078-850bur83t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tarea: Privacidad, identidad digital y uso responsable de la tecnología.<br />Qué haremos: Trabajaremos con recursos sobre protección de datos, privacidad e identidad digital y elaboraremos un pequeño decálogo de recomendaciones.<br />Agrupamiento: Pequeño grupo.<br />Espacio: Aula ordinaria o aula TIC.<br />Herramientas: Recursos de AEPD e INCIBE, Padlet, Canva.<br />Resultado: Decálogo de uso responsable de la tecnología.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078486078-850bur83t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tarea: Privacidad, identidad digital y uso responsable de la tecnología.<br />Qué haremos: Trabajaremos con recursos sobre protección de datos, privacidad e identidad digital y elaboraremos un pequeño decálogo de recomendaciones.<br />Agrupamiento: Pequeño grupo.<br />Espacio: Aula ordinaria o aula TIC.<br />Herramientas: Recursos de AEPD e INCIBE, Padlet, Canva.<br />Resultado: Decálogo de uso responsable de la tecnología.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078504892-5v8fkmcrp</odePageId>
+  <odeParentPageId>page-1778078301578-25cryj4ks</odeParentPageId>
+  <pageName>Sesión 7</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 7</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078504892-5v8fkmcrp</odePageId>
+      <odeBlockId>block-1778078512880-lb17pcmx5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078504892-5v8fkmcrp</odePageId>
+          <odeBlockId>block-1778078512880-lb17pcmx5</odeBlockId>
+          <odeIdeviceId>idevice-1778078512876-r8ofq8e44</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tarea: Elaboración del producto final.<br />Qué haremos: Diseñaremos en Canva la infografía final del proyecto, organizando la información y seleccionando lo más importante.<br />Agrupamiento: Pequeño grupo.<br />Espacio: Aula ordinaria con portátiles o aula TIC.<br />Herramientas: Canva, Padlet, materiales trabajados en sesiones anteriores.<br />Resultado: Versión casi final del producto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078512876-r8ofq8e44","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tarea: Elaboración del producto final.<br />Qué haremos: Diseñaremos en Canva la infografía final del proyecto, organizando la información y seleccionando lo más importante.<br />Agrupamiento: Pequeño grupo.<br />Espacio: Aula ordinaria con portátiles o aula TIC.<br />Herramientas: Canva, Padlet, materiales trabajados en sesiones anteriores.<br />Resultado: Versión casi final del producto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078532916-71vr8602i</odePageId>
+  <odeParentPageId>page-1778078301578-25cryj4ks</odeParentPageId>
+  <pageName>Sesión 8 </pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 8 </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078532916-71vr8602i</odePageId>
+      <odeBlockId>block-1778078542257-z5jg6ve7i</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078532916-71vr8602i</odePageId>
+          <odeBlockId>block-1778078542257-z5jg6ve7i</odeBlockId>
+          <odeIdeviceId>idevice-1778078542254-0xka4a503</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Tarea: Exposición, coevaluación y reflexión final.<br />Qué haremos: Presentaremos el producto final al resto de la clase, realizaremos una coevaluación sencilla y una breve reflexión sobre lo aprendido y las dificultades encontradas.<br />Agrupamiento: Gran grupo y reflexión individual.<br />Espacio: Aula ordinaria.<br />Herramientas: Canva, rúbrica o ficha de coevaluación, proyector.<br />Resultado: Exposición oral, valoración del trabajo y cierre del proyecto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078542254-0xka4a503","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Tarea: Exposición, coevaluación y reflexión final.<br />Qué haremos: Presentaremos el producto final al resto de la clase, realizaremos una coevaluación sencilla y una breve reflexión sobre lo aprendido y las dificultades encontradas.<br />Agrupamiento: Gran grupo y reflexión individual.<br />Espacio: Aula ordinaria.<br />Herramientas: Canva, rúbrica o ficha de coevaluación, proyector.<br />Resultado: Exposición oral, valoración del trabajo y cierre del proyecto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078565936-35vo3khuf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>15</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078565936-35vo3khuf</odePageId>
+      <odeBlockId>block-1778078567907-8enzlhoj4</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078565936-35vo3khuf</odePageId>
+          <odeBlockId>block-1778078567907-8enzlhoj4</odeBlockId>
+          <odeIdeviceId>idevice-1778078567906-5ip160j0a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta línea temporal resume de forma visual las fases del proyecto, las tareas principales, los agrupamientos, las herramientas y los espacios que se utilizarán en cada momento.</p>
+<p><img src="{{context_path}}/content/resources/Línea temporal.png" width="1536" height="864" alt="" /><img src="{{context_path}}/content/resources/Línea temporal (1).pdf" title="Línea temporal" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078567906-5ip160j0a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta línea temporal resume de forma visual las fases del proyecto, las tareas principales, los agrupamientos, las herramientas y los espacios que se utilizarán en cada momento.</p>\n<p><img src=\"{{context_path}}/content/resources/Línea temporal.png\" width=\"1536\" height=\"864\" alt=\"\" /><img src=\"{{context_path}}/content/resources/Línea temporal (1).pdf\" title=\"Línea temporal\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078725333-11r57kz8b</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>16</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078725333-11r57kz8b</odePageId>
+      <odeBlockId>block-1778078727475-tdu1n00b8</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078725333-11r57kz8b</odePageId>
+          <odeBlockId>block-1778078727475-tdu1n00b8</odeBlockId>
+          <odeIdeviceId>idevice-1778078727475-40jmhnc2n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La evaluación del proyecto tendrá en cuenta tanto el resultado final como el proceso de trabajo desarrollado durante las distintas sesiones.</p>
+<p> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078727475-40jmhnc2n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La evaluación del proyecto tendrá en cuenta tanto el resultado final como el proceso de trabajo desarrollado durante las distintas sesiones.</p>\n<p> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078746260-iv4ryp3xz</odePageId>
+  <odeParentPageId>page-1778078725333-11r57kz8b</odeParentPageId>
+  <pageName>Criterios de evaluación</pageName>
+  <odeNavStructureOrder>17</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078746260-iv4ryp3xz</odePageId>
+      <odeBlockId>block-1778078756714-ozqfusnbf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078746260-iv4ryp3xz</odePageId>
+          <odeBlockId>block-1778078756714-ozqfusnbf</odeBlockId>
+          <odeIdeviceId>idevice-1778078756709-3wxr3y3f7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A lo largo del proyecto se trabajarán distintos criterios de evaluación de la materia de Filosofía de 1.º de Bachillerato. La relación principal entre tareas y criterios es la siguiente:</p>
+<p>Tarea 1. Activación de ideas previas → 1.1<br />Tarea 2. Búsqueda guiada de información fiable → 2.1<br />Tarea 3. Comparación de formas de conocimiento → 5.2<br />Tarea 4. Detección de falacias y sesgos → 3.2<img src="{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_.pdf" alt="" /><br />Tarea 5. Debate filosófico guiado → 4.1<br />Tarea 6. Privacidad e identidad digital → 8.1<br />Tarea 7. Elaboración del producto final → 2.2<br />Tarea 8. Exposición y reflexión final → 3.1</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078756709-3wxr3y3f7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A lo largo del proyecto se trabajarán distintos criterios de evaluación de la materia de Filosofía de 1.º de Bachillerato. La relación principal entre tareas y criterios es la siguiente:</p>\n<p>Tarea 1. Activación de ideas previas → 1.1<br />Tarea 2. Búsqueda guiada de información fiable → 2.1<br />Tarea 3. Comparación de formas de conocimiento → 5.2<br />Tarea 4. Detección de falacias y sesgos → 3.2<img src=\"{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_.pdf\" alt=\"\" /><br />Tarea 5. Debate filosófico guiado → 4.1<br />Tarea 6. Privacidad e identidad digital → 8.1<br />Tarea 7. Elaboración del producto final → 2.2<br />Tarea 8. Exposición y reflexión final → 3.1</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078908557-24pk9mxap</odePageId>
+  <odeParentPageId>page-1778078725333-11r57kz8b</odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>18</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078908557-24pk9mxap</odePageId>
+      <odeBlockId>block-1778078921750-9y18m92em</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078908557-24pk9mxap</odePageId>
+          <odeBlockId>block-1778078921750-9y18m92em</odeBlockId>
+          <odeIdeviceId>idevice-1778078921748-4zdq7tuei</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para evaluar este proyecto se utilizarán dos instrumentos principales:</p>
+<ul>
+<li>una rúbrica para valorar el producto final y la exposición oral.</li>
+<li>una lista de cotejo para observar el proceso de trabajo del alumnado durante las distintas sesiones.</li>
+</ul>
+<p>Estos instrumentos permiten valorar no solo el resultado final, sino también la participación, la búsqueda de información, la capacidad de análisis, el trabajo cooperativo y el uso responsable de la tecnología.</p>
+<p><img src="{{context_path}}/content/resources/abla.png" width="864" height="486" alt="" /></p>
+<p></p>
+<p><strong>Lista de cotejo:</strong></p>
+<p>(Sí / A veces / No)</p>
+<ul>
+<li>Participa activamente en las tareas del grupo</li>
+<li>Busca información de forma adecuada</li>
+<li>Selecciona fuentes fiables</li>
+<li>Respeta turnos y escucha a los demás</li>
+<li>Identifica falacias, sesgos o mensajes problemáticos</li>
+<li>Usa la tecnología de forma responsable</li>
+<li>Intenta resolver pequeñas incidencias técnicas antes de pedir ayuda</li>
+<li>Cumple con la tarea asignada dentro del grupo</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078921748-4zdq7tuei","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para evaluar este proyecto se utilizarán dos instrumentos principales:</p>\n<ul>\n<li>una rúbrica para valorar el producto final y la exposición oral.</li>\n<li>una lista de cotejo para observar el proceso de trabajo del alumnado durante las distintas sesiones.</li>\n</ul>\n<p>Estos instrumentos permiten valorar no solo el resultado final, sino también la participación, la búsqueda de información, la capacidad de análisis, el trabajo cooperativo y el uso responsable de la tecnología.</p>\n<p><img src=\"{{context_path}}/content/resources/abla.png\" width=\"864\" height=\"486\" alt=\"\" /></p>\n<p></p>\n<p><strong>Lista de cotejo:</strong></p>\n<p>(Sí / A veces / No)</p>\n<ul>\n<li>Participa activamente en las tareas del grupo</li>\n<li>Busca información de forma adecuada</li>\n<li>Selecciona fuentes fiables</li>\n<li>Respeta turnos y escucha a los demás</li>\n<li>Identifica falacias, sesgos o mensajes problemáticos</li>\n<li>Usa la tecnología de forma responsable</li>\n<li>Intenta resolver pequeñas incidencias técnicas antes de pedir ayuda</li>\n<li>Cumple con la tarea asignada dentro del grupo</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778080056924-2lycfx88s</odePageId>
+  <odeParentPageId>page-1778078725333-11r57kz8b</odeParentPageId>
+  <pageName>Cómo se te va a evaluar</pageName>
+  <odeNavStructureOrder>19</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Cómo se te va a evaluar</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778080056924-2lycfx88s</odePageId>
+      <odeBlockId>block-1778080066060-fzzu1ojzp</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778080056924-2lycfx88s</odePageId>
+          <odeBlockId>block-1778080066060-fzzu1ojzp</odeBlockId>
+          <odeIdeviceId>idevice-1778080066059-vwk12k6n3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proyecto se valorará:</p>
+<ul>
+<li>la comprensión de los contenidos trabajados</li>
+<li>la capacidad para distinguir entre ciencia, filosofía, religión, opinión y desinformación</li>
+<li>la selección de información fiable</li>
+<li>la participación en el grupo</li>
+<li>el uso responsable de la tecnología</li>
+<li>la calidad del producto final</li>
+<li>y la exposición oral</li>
+</ul>
+<p>No se tendrá en cuenta solo el resultado final, sino también el proceso seguido durante las diferentes sesiones.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778080066059-vwk12k6n3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proyecto se valorará:</p>\n<ul>\n<li>la comprensión de los contenidos trabajados</li>\n<li>la capacidad para distinguir entre ciencia, filosofía, religión, opinión y desinformación</li>\n<li>la selección de información fiable</li>\n<li>la participación en el grupo</li>\n<li>el uso responsable de la tecnología</li>\n<li>la calidad del producto final</li>\n<li>y la exposición oral</li>\n</ul>\n<p>No se tendrá en cuenta solo el resultado final, sino también el proceso seguido durante las diferentes sesiones.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778080134722-0mwqvurtt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>20</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778080134722-0mwqvurtt</odePageId>
+      <odeBlockId>block-1778080136402-ihogz2qn6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778080134722-0mwqvurtt</odePageId>
+          <odeBlockId>block-1778080136402-ihogz2qn6</odeBlockId>
+          <odeIdeviceId>idevice-1778080136401-fgsv4pe7p</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Materia y nivel: Filosofía, 1.º de Bachillerato.<br />Temporalización: 8 sesiones.<br />Producto final: infografía en Canva y exposición oral.<br />Metodología: trabajo cooperativo, análisis guiado de información, debate filosófico, producción final en pequeño grupo.<br />Herramientas: Padlet, Canva, Moodle Centros, recursos AEPD e INCIBE.<br />Atención a la diversidad y DUA: se ofrecen apoyos visuales, recursos variados, secuenciación clara de tareas, trabajo cooperativo, plantillas y materiales en distintos formatos.<br />Relación entre tareas y criterios: véase la siguiente tabla.<img src="{{context_path}}/content/resources/Sin título.png" width="1177" height="654" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778080136401-fgsv4pe7p","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Materia y nivel: Filosofía, 1.º de Bachillerato.<br />Temporalización: 8 sesiones.<br />Producto final: infografía en Canva y exposición oral.<br />Metodología: trabajo cooperativo, análisis guiado de información, debate filosófico, producción final en pequeño grupo.<br />Herramientas: Padlet, Canva, Moodle Centros, recursos AEPD e INCIBE.<br />Atención a la diversidad y DUA: se ofrecen apoyos visuales, recursos variados, secuenciación clara de tareas, trabajo cooperativo, plantillas y materiales en distintos formatos.<br />Relación entre tareas y criterios: véase la siguiente tabla.<img src=\"{{context_path}}/content/resources/Sin título.png\" width=\"1177\" height=\"654\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778080281976-je6od8y28</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para el profesorado</pageName>
+  <odeNavStructureOrder>21</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para el profesorado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778080281976-je6od8y28</odePageId>
+      <odeBlockId>block-1778080283941-8nsdckinu</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778080281976-je6od8y28</odePageId>
+          <odeBlockId>block-1778080283941-8nsdckinu</odeBlockId>
+          <odeIdeviceId>idevice-1778080283940-9qwb5tcaj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este apartado se recogen algunas herramientas, apps, tutoriales y recursos que pueden resultar útiles para la gestión del aula, la creación de materiales y el desarrollo del proyecto.</p>
+<ul style="list-style-type: square;">
+<li> https://trello.com/b/qVaHtVfR/herramientas-digitales-que-utilizo-en-mi-aula-de-filosof%C3%ADa</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778080283940-9qwb5tcaj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este apartado se recogen algunas herramientas, apps, tutoriales y recursos que pueden resultar útiles para la gestión del aula, la creación de materiales y el desarrollo del proyecto.</p>\n<ul style=\"list-style-type: square;\">\n<li> https://trello.com/b/qVaHtVfR/herramientas-digitales-que-utilizo-en-mi-aula-de-filosof%C3%ADa</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778080316915-gzuah2vzy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>22</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778080316915-gzuah2vzy</odePageId>
+      <odeBlockId>block-1778082485804-hnz0dh4ls</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778080316915-gzuah2vzy</odePageId>
+          <odeBlockId>block-1778082485804-hnz0dh4ls</odeBlockId>
+          <odeIdeviceId>idevice-1778082485804-t3wtpa2el</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Pensar con criterio en la era digital: ciencia, filosofía, opinión y verdad</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Proyecto para Filosofía de 1.º de Bachillerato sobre formas de conocimiento, pensamiento crítico, desinformación y ciudadanía digital</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Carmen Castán Baena</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
